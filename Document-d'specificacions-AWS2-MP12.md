@@ -24,11 +24,11 @@ Especificacions:
 
     1. Visitante (sin autentificación): 
 
-         1. Visitante del portal (front-end): Visualiza los videos y imagenes. 
+         1. Visualiza los vídeos e imágenes. 
 
     2. Usuario (con autentificación):
 
-         2. Visitante del portal (front-end): Visualiza los videos y imagenes, tiene posibilidad de subir contenido, de valorar contenido, de comentar-lo y de visitar los datos de su cuenta..
+         1. Visualiza los videos y imagenes, tiene posibilidad de subir contenido, de valorar contenido, de comentar-lo y de visitar los datos de su cuenta..
 
 Podemos distinguir varias views/vistas en la aplicación:
 

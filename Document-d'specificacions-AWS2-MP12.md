@@ -32,7 +32,7 @@ Especificacions:
          2. Pueden hacer comentarios.
          3. Puede denunciar los comentarios.
                   * Las denuncias generan automaticamente un email automatico al responsable del canal y al
-                  administrador.
+                    administrador.
          4. Pueden subir contenido (Vídeos e imágenes).
          5. El perfil de usuario tendra una foto de perfil, información personal (A elección del usuario), comentarios   
             realizados.

@@ -28,16 +28,18 @@ Especificacions:
 
     2. Usuario (con autentificación):
 
-         1. Pueden visualiza los vídeos y imágenes
+         1. Pueden buscar y visualiza los vídeos y imágenes.
          2. Pueden hacer comentarios.
          3. Puede denunciar los comentarios.
                   * Las denuncias generan automaticamente un email automatico al responsable del canal y al
                   administrador.
          4. Pueden subir contenido (Vídeos e imágenes).
-         5. El perfil de usuario tendra una foto de perfil, información (Personal a elección del usuario), comentarios   
-realizados.
-         4.tiene posibilidad de subir contenido
-       de valorar contenido, de comentar-lo y de visitar los datos de su cuenta..
+         5. El perfil de usuario tendra una foto de perfil, información personal (A elección del usuario), comentarios   
+            realizados.
+         6. Me gusta y no me gusta.
+         7. Consultar visualizaciones.
+         8. Ver comentarios tipo news feed, con búsqueda aleatoria i/o orden cronológico.
+      
 
 Podemos distinguir varias views/vistas en la aplicación:
 

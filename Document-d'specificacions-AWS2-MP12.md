@@ -41,13 +41,13 @@ Especificacions:
          8. Ver comentarios tipo news feed, con búsqueda aleatoria i/o orden cronológico.
       
 
-Podemos distinguir varias views/vistas en la aplicación:
+Podemos distinguir varias views/vistas de la aplicación:
 
-Vista home: Se mostrara el contenido de vídeos. (Común Visitante/Usuario).
+**Vista home:** Visualizar el contenido de vídeos e imágenes. (Común Visitante/Usuario).
 
-Vista albums: Se mostraran los albums que hay. (Común Visitante/Usuario).
+**Vista albums:** Visualizar los albums. (Común Visitante/Usuario).
 
-Vista vídeo: Se mostrara el vídeo en cuestión, los comentarios de este, "Likes" y "Dislikes". (Común pero con diferentes funcionalidades si eres usuario o no).
+**Vista vídeo:** Visualizar el video, los comentarios de este, "Likes" y "Dislikes". (Común pero con diferentes funcionalidades si eres usuario o no).
 
 Vista del album: Se mostraran las fotos del album, los comentarios, etc. (Común pero con diferentes funcionalidades si eres usuario o no).
 

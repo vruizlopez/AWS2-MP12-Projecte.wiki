@@ -10,7 +10,9 @@ El portal multimedia se realizara con el Framework Laravel.
 
 Un portal Multimedia de Internet es un sitio web que ofrece al usuario, de forma fácil e integrada, el acceso a una serie de recursos y de servicios relacionados a un mismo tema. Incluye como su propio nombre indica contenido multimedia.
 
-## La aplicacion
+## La aplicación
 
-La aplicacion tiene diferentes partes
+Tenemos varias facetas o caras de la aplicación:
+
+* Cliente del portal (front-end): realitza comanda setmanalment després de la recollida i abans del dia de tancament (inicialment divendres migdia).
 

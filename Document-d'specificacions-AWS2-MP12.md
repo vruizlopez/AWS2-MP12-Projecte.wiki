@@ -24,11 +24,20 @@ Especificacions:
 
     1. Visitante (sin autentificación): 
 
-         1. Visualiza los vídeos e imágenes. 
+         1. Pueden visualiza los vídeos e imágenes. 
 
     2. Usuario (con autentificación):
 
-         1. Visualiza los videos y imagenes, tiene posibilidad de subir contenido, de valorar contenido, de comentar-lo y de visitar los datos de su cuenta..
+         1. Pueden visualiza los vídeos y imágenes
+         2. Pueden hacer comentarios.
+         3. Puede denunciar los comentarios.
+                  * Las denuncias generan automaticamente un email automatico al responsable del canal y al
+                  administrador.
+         4. Pueden subir contenido (Vídeos e imágenes).
+         5. El perfil de usuario tendra una foto de perfil, información (Personal a elección del usuario), comentarios   
+realizados.
+         4.tiene posibilidad de subir contenido
+       de valorar contenido, de comentar-lo y de visitar los datos de su cuenta..
 
 Podemos distinguir varias views/vistas en la aplicación:
 

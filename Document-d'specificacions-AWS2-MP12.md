@@ -1,11 +1,16 @@
-# Especificacions: portal multimedia
+# Especificaciones: portal multimedia
 
 Crear un portal en el cual ofreceremos contenido propio y los propios usuarios podrán subir su contenido. (Tipo Youtube).
 
-## Projecte 
+## Proyecto 
 
 El portal multimedia se realizara con el Framework Laravel.
 
-## El client: Què és un portal multimedia?
+## El cliente: Que es un portal multimedia?
 
 Un portal Multimedia de Internet es un sitio web que ofrece al usuario, de forma fácil e integrada, el acceso a una serie de recursos y de servicios relacionados a un mismo tema. Incluye como su propio nombre indica contenido multimedia.
+
+## La aplicacion
+
+La aplicacion tiene diferentes partes
+

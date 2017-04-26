@@ -12,7 +12,19 @@ Un portal Multimedia de Internet es un sitio web que ofrece al usuario, de forma
 
 ## La aplicación
 
-Tenemos varias facetas o caras de la aplicación:
+Perfiles:
 
-* Cliente del portal (front-end): realitza comanda setmanalment després de la recollida i abans del dia de tancament (inicialment divendres migdia).
+* Visitante (sin autentifiación).
+
+* Usuario (con autentifiación).
+
+* Administrador
+
+
+Especificacions:
+
+    1. Visitante: 
+
+1. Visitante del portal (front-end): Visualiza los videos y imagenes.
+
 

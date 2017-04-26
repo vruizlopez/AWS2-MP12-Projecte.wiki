@@ -1,3 +1,3 @@
 Bienvenido a AWS2-MP12-Projecte wiki!
 
-[HOla](https://github.com/vruizlopez/AWS2-MP12-Projecte/wiki/Document-d'specificacions-AWS2-MP12)
+[Document d'specificacions AWS2 MP12](https://github.com/vruizlopez/AWS2-MP12-Projecte/wiki/Document-d'specificacions-AWS2-MP12)

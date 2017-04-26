@@ -25,6 +25,6 @@ Especificacions:
 
     1. Visitante: 
 
-1. Visitante del portal (front-end): Visualiza los videos y imagenes.
+         1. Visitante del portal (front-end): Visualiza los videos y imagenes.
 
 

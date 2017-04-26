@@ -23,8 +23,14 @@ Perfiles:
 
 Especificacions:
 
-    1. Visitante: 
+    1. Visitante (sin autentificación): 
 
          1. Visitante del portal (front-end): Visualiza los videos y imagenes.
+
+    2. Usuario (con autentificación):
+
+
+
+    3. Administrador:
 
 

@@ -1,1 +1,3 @@
-Se va a desarrollar un portal multimedia con el Framework de PHP Laravel. 
+Crear un portal en el cual ofreceremos contenido propio y contenido de páginas webs externas (Vídeos e imágenes).
+
+El portal multimedia se realizara con el Framework Laravel.

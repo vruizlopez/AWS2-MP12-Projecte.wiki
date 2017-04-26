@@ -1,1 +1,1 @@
-Welcome to the AWS2-MP12-Projecte wiki!
+Se va a desarrollar un portal multimedia con el Framework de PHP Laravel. 

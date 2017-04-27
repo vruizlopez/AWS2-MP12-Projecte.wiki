@@ -47,9 +47,9 @@ Podemos distinguir varias views/vistas de la aplicación:
 
 **Vista albums:** Visualizar los albums. (Común Visitante/Usuario).
 
-**Vista vídeo:** Visualizar el video, los comentarios de este, "Likes" y "Dislikes". (Común pero con diferentes funcionalidades si eres usuario o no).
+**Vista vídeo:** Visualizar el vídeo, los comentarios , "Me gusta" y "No me gusta". (Común pero con diferentes funcionalidades si eres Usuario o Visitante).
 
-Vista del album: Se mostraran las fotos del album, los comentarios, etc. (Común pero con diferentes funcionalidades si eres usuario o no).
+**Vista del álbum**: Se mostraran las fotos del album, los comentarios, etc. (Común pero con diferentes funcionalidades si eres usuario o no).
 
 Vista contacto: Habrá un formulario de contacto para el usuario. (común)
 

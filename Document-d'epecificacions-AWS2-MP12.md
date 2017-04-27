@@ -47,19 +47,19 @@ Podemos distinguir varias views/vistas de la aplicación:
 
 **Vista albums:** Visualizar los albums. (Común Visitante/Usuario).
 
-**Vista vídeo:** Visualizar el vídeo, los comentarios , "Me gusta" y "No me gusta". (Común pero con diferentes funcionalidades si eres Usuario o Visitante).
+**Vista vídeo:** Visualizar el vídeo, los comentarios , "Me gusta" y "No me gusta". (Común pero con diferentes funcionalidades si eres Visitante o Usuario).
 
-**Vista del álbum**: Se mostraran las fotos del album, los comentarios, etc. (Común pero con diferentes funcionalidades si eres usuario o no).
+**Vista del álbum:** Mostrara las fotos del álbum, los comentarios, "Me gusta" y "No me gusta". (Común pero con diferentes funcionalidades si eres Visitante o Usuario).
 
-Vista contacto: Habrá un formulario de contacto para el usuario. (común)
+**Vista contacto:** Habrá un formulario de contacto para el usuario. (común)
 
-Vista de categorías: Se podrá filtrar el contenido por categorías. (común)
+**Vista de categorías:** Se podrá filtrar el contenido por categorías. (común)
 
-Vista filtraje categorías: Se mostrara el contenido una vez filtrado. (común)
+**Vista filtraje categorías:** Se mostrara el contenido una vez filtrado. (común)
 
-Vista del perfil: El usuario podrá ver y editar la información de su perfil. (Únicamente usuarios logueados).
+**Vista del perfil:** El usuario podrá ver y editar la información de su perfil. (Únicamente usuarios logueados).
 
-Vista del chat: Habrá un chat en el cual los usuarios podrán hablar entre ellos. (Usuarios logueados).
+**Vista del chat:** Habrá un chat en el cual los usuarios podrán hablar entre ellos. (Usuarios logueados).
 
 
 

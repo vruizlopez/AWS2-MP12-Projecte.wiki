@@ -20,6 +20,8 @@ Tenemos varias caras de la aplicación.
 
 * Usuario (con autentifiación).
 
+* Usuario administrador.
+
 Especificacions:
 
     1. Visitante (sin autentificación): 

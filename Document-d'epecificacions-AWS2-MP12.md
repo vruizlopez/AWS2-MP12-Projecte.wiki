@@ -80,8 +80,7 @@ La aplicación se realizara:
 
 *         Reducción  de costos y tiempos en el desarrollo y mantenimiento.
 *         Curva de aprendizaje relativamente Baja (en comparación con otros framework Php).
-*         Flexible y adaptable no solo al MVC Tradicional (Modelo vista controlador) sino que para reducir código propone 
-usar “Routes with clousures”.
+*         Flexible y adaptable no solo al MVC Tradicional (Modelo vista controlador) sino que para reducir código propone usar “Routes with clousures”.
 *         Buena y abundante documentación sobre todo en el sitio oficial.
 *         Posee una amplia comunidad  y foros.
 *         Es modular y con una amplio sistemas de paquetes y drivers con el que se puede extender la funcionalidad de forma 

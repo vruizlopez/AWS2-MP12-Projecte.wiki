@@ -61,5 +61,13 @@ Podemos distinguir varias views/vistas de la aplicación:
 
 **Vista chat:** Habrá un chat en el cual los usuarios podrán hablar entre ellos. (Usuarios con autentificación).
 
+## Especificaciones funcionales
 
+**Especificaciones para los Visitantes/Usuarios**
+
+**Especificaciones para los Usuarios Administradores**
+
+**Especificaciones comunes**
+
+##Especificaciones no-funcionales
 

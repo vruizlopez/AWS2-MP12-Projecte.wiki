@@ -69,5 +69,5 @@ Podemos distinguir varias views/vistas de la aplicación:
 
 **Especificaciones comunes**
 
-##Especificaciones no-funcionales
+## Especificaciones no-funcionales
 

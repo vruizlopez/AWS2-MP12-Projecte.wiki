@@ -73,3 +73,11 @@ Podemos distinguir varias views/vistas de la aplicación:
 
 ## Especificaciones no-funcionales
 
+La aplicación se realizara:
+
+* En lenguaje PHP y JavaScript.
+
+* Con el framework Laravel.
+
+
+

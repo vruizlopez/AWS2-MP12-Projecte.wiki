@@ -71,7 +71,7 @@ Podemos distinguir varias views/vistas de la aplicación:
 
 **Especificaciones comunes**
 1. Visualización reponsive para dispositivos estándar y móviles  (PC, smartphone, tablet).
-         1. Especialmente para la visualización de los vídeos.
+   1. Especialmente para la visualización de los vídeos.
 2. Diseño y usabilidad.
 3. Se debe prever un sistema de contingencia por si falla internet, el servidor, etc. (Recuperación de informes en PDF imprimibles en un backup o enviados automáticamente por correo, etc.).
 
